@@ -11,7 +11,8 @@ fi
 echo "Hallo, $NAME!"
 echo "Heute ist $(date +%A)."
 
-echo "Ich zähle bis 3:"
-for i in 1 2 3; do
-  echo "  -> $i"
+echo "Ich zähle bis 5:"
+for i in {1..5}
+do
+  echo $i
 done
